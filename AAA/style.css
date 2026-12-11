@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+body{
+    background-color: pink;
+}
+
+h1{
+    font-family: "Playfair Display", serif;
+    color: brown;
+    font-size: 48px;
+}
+
+.bg-purple{
+    background-color: plum;
+}
+
+.text-brown{
+    color: brown;
+
+}
+
+.dinosaur-box{
+    background-color: aquamarine;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 50px;
+    margin: 50px;
+}
+
+.img-50{
+    width: 50%;
+}

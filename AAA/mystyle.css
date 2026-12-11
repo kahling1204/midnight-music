@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+.container-fluid{
+    padding: 0;
+}
+
+/*navbar*/
+
+.navbar{
+    font-family: "Nunito", sans-serif;
+}
+
+.brand-logo img{
+    width: 200px;
+}
+
+.bg-dark{
+    background-color: black !important;
+}
+
+.nav-item{
+    padding: 0 50px;
+}
+
+/*header*/
+
+h1{
+    font-family: "Playfair Display", serif;
+    font-size: 56px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+h3{
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+}
+
+
+/*homepage*/
+.bg-purple{
+    background-color: #A7AAE1;
+}
+
+.text-white{
+    color: whitesmoke;
+}
+
+.bg-primary{
+    background-color: #4E56C0 !important; 
+}
+
+.bg-secondary{
+    background-color: #C5B0CD !important;
+}
+
+
+
+.p1{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 600;
+}
+
+
+.mt-200{
+    margin-top: 200px;
+}
+
+.img-50{
+    width: 200px;
+}
+
+/*Carousel*/
+
+.carousel-caption{
+    color: #C5B0CD;
+    bottom:5%;
+}
+
+/*Card*/
+.card-img{
+    width: 100%;
+}
+
+.btn-primary{
+    background-color: #4E56C0;
+    border:0px ; 
+    border-radius: 16px;
+    padding: 8px 16px;
+}
+
+.btn-primary:hover{
+    background-color: #A7AAE1;
+}
+
+
+
+
+/*about*/
+
